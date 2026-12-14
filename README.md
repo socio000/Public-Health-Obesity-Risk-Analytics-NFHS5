@@ -1,7 +1,6 @@
-# Public-Health-Obesity-Risk-Analytics-NFHS5
-End-to-end Public Health Analytics project using Python, SQL, and Power BI to identify socioeconomic determinants of obesity through statistical modelling, population risk segmentation, and interactive business intelligence dashboards built on NFHS-5 microdata.
-
 # 📊 Public Health Risk Intelligence: Obesity & Socioeconomic Determinants Analysis
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![SQL](https://img.shields.io/badge/SQL-analytics-orange) ![Power BI](https://img.shields.io/badge/Power%20BI-dashboard-yellow) ![Records](https://img.shields.io/badge/records-600k%2B-brightgreen)
 
 An end-to-end Public Health Analytics and Business Intelligence project leveraging India's **National Family Health Survey (NFHS-5)** microdata (600,000+ records) to identify the socioeconomic and demographic determinants of obesity.
 
